@@ -1,38 +1,25 @@
-# ContactsManager
+# Contacts Manager
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 13.2.3.
+A full-stack contacts app built in 2022: an Angular single-page app with NgRx state management and a PrimeNG UI, backed by a Node.js/Express REST API and MongoDB.
 
-## Development server
+> An earlier project, kept as an archive. For current work, see my pinned repositories.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+## Features
 
-## Backend server
+- Create, view, edit and delete contacts, with editing in a dialog
+- Reactive forms with validation, a loading indicator and toast notifications
+- App state managed with NgRx (actions, reducers, effects, selectors)
+- REST API in Node.js and Express (full CRUD), with data stored in MongoDB
+- End-to-end tests with Cypress, unit tests with Karma
 
-To start the node and express server, you must have MongoDB installed on your local development system.
-Run nodemon to connect to database.
-Once the MongoDB community edition has been set up, then run the below command to evoke the database:
+## Tech stack
 
-`brew services start mongodb-community`
+Angular 13 · TypeScript · RxJS · NgRx · PrimeNG · Node.js · Express · MongoDB · Cypress · Karma
 
-Next, execute the command while staying in the server folder (node-backend):
-`nodemon`
+## Running locally
 
-## Code scaffolding
+Requires Node.js and a local MongoDB instance (on macOS: `brew services start mongodb-community`).
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
-
-## Build
-
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+1. Start the API: in `node-backend/`, run `npm install`, then `nodemon`.
+2. Start the frontend: in the project root, run `npm install`, then `ng serve`, and open http://localhost:4200/.
+3. Run the tests: `ng test` for unit tests and `npx cypress open` for end-to-end tests.
